@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Astra chat</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div><h1>Astra chat</h1><p>GPT-6.3 Astra modeli</p></div>
+  <button id="clear" type="button">Yangi suhbat</button>
+</header>
+<main id="log" aria-live="polite">
+  <p id="empty">Savolingizni yozing.</p>
+</main>
+<form id="form">
+  <textarea id="text" rows="1" maxlength="8000" placeholder="Xabar yozing" aria-label="Xabar" required></textarea>
+  <button id="send">Yuborish</button>
+</form>
+<script src="app.js"></script>
+</body>
+</html>
